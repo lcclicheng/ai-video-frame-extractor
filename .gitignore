@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+demo_frame_extractor/
+extracted_frames/
