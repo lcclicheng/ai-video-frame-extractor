@@ -88,16 +88,20 @@ Exit code is `0` when every clip succeeds, `1` otherwise (handy in batch scripts
 | Demo dataset generator (incl. faulty files) | sample clip only | ✅ |
 | PDF manual | README | ✅ 2-page manual |
 
-The Pro Toolbox is part of the Japanese lineup on **[BOOTH → rillvela.booth.pm](https://rillvela.booth.pm/)**. English production kits (QC checklist, Excel production kit, Action State Chain kit, Windows asset batch QC tool, complete bundle) are on **[Gumroad → rillvela.gumroad.com](https://rillvela.gumroad.com/)**.
+The Pro Toolbox is part of the Japanese lineup on **[BOOTH → ernestli.booth.pm](https://ernestli.booth.pm/)**. English production kits (QC checklist, Excel production kit, Action State Chain kit, Windows asset batch QC tool, complete bundle) are on **[Gumroad → licorice620.gumroad.com](https://licorice620.gumroad.com/)**.
 
 ## About the author
 
 Built by **Ernest Li ([@rillvela](https://x.com/rillvela))** — AI video pipeline builder and QC lead behind 5 commercial AI manga-dramas (884 storyboard clips, 3,005 managed assets) and a 1,000+ clips/day AI video QC workflow.
 
-- 🛒 BOOTH (日本語): https://rillvela.booth.pm/
-- 🛒 Gumroad (English): https://rillvela.gumroad.com/
+- 🛒 BOOTH (日本語): https://ernestli.booth.pm/
+- 🛒 Gumroad (English): https://licorice620.gumroad.com/
 - 𝕏 X / Twitter: https://x.com/rillvela
 - 💼 Portfolio: https://portfolio.ernestbuilds.top/
+-  All stores: https://lcclicheng.github.io/rillvela-shop/
+-   Ko-fi: https://ko-fi.com/ernestli/shop
+-    Payhip: https://payhip.com/ernestLi
+-     itch.io: https://lcclicheng.itch.io/
 
 ## License
 
@@ -116,4 +120,4 @@ I2V（Image-to-Video）で「前のカットの最終フレームを、次のカ
 - Windows は `run_extract_frames.bat` に動画フォルダをドラッグ＆ドロップするだけ
 - 動作確認: `python extract_first_last_frame.py --check` / `python extract_first_last_frame.py --demo`
 
-解像度・FPS・尺・命名規則の一括 CSV 監査や、4次元 QC チェックボックス付き HTML コンタクトシート生成まで必要な方は、BOOTH の「AI動画制作 Windows自動化ツールボックス Pro」をご覧ください → https://rillvela.booth.pm/
+解像度・FPS・尺・命名規則の一括 CSV 監査や、4次元 QC チェックボックス付き HTML コンタクトシート生成まで必要な方は、BOOTH の「AI動画制作 Windows自動化ツールボックス Pro」をご覧ください → https://ernestli.booth.pm/
